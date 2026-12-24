@@ -1,0 +1,3 @@
+Hello Noman!
+I am learning Python File Handling.
+I am learning GenAI.

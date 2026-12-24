@@ -1,0 +1,9 @@
+{
+    "name": "Noman",
+    "age": 21,
+    "skills": [
+        "Python",
+        "LangChain",
+        "RAG"
+    ]
+}
